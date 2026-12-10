@@ -3,7 +3,7 @@
  "package": "pyshacl",
  "version": "1.0.0",
  "title": "مكتبة pyshacl للغة APL",
- "description": "مكتبة pyshacl للغة APL. كلمات عربية للغة APL تلف حزمة pyshacl.",
+ "description": "التحقق من بيانات RDF بقواعد SHACL بأسماء عربية: القيود والأهداف.",
  "entry": "pyshacl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
